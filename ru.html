@@ -129,6 +129,8 @@
   .chapter-body h2 { margin:0; font:700 27px/1.2 'Amiri',Georgia,serif; color:#7A1F22; }
   .chapter-body h2 a { color:#7A1F22; border-bottom:2px solid #E0B44A; text-decoration:none; }
   .chapter-body p { margin:11px 0 0; font:400 15.5px/1.8 'PT Sans',sans-serif; color:#4A2A20; }
+  .chapter-body p.stack { margin-top:13px; padding-top:9px; border-top:1px dashed #C9A96B; font:400 12.5px/1.75 'Courier New',Courier,monospace; color:#7A5A3A; }
+  .chapter-body p.stack b { color:#7A1F22; font-weight:700; }
   .prologue { border-style:dashed; background:#F2E8CE; margin-bottom:0; }
   .prologue .chapter-num { color:#9A7B4A; border-right:1px dashed #C9A96B; }
   .prologue .chapter-num em { font-size:30px; }
@@ -357,6 +359,7 @@
       <div class="chapter-body">
         <h2>Forward deployed инженер, <a href="https://nuoxera.com">Nuoxera</a> — первый</h2>
         <p>Работаю внутри клиентских команд: выясняю задачу бизнеса и довожу до продакшена системы на ИИ — API, конвейеры данных, интерфейсы. На мне архитектура, интеграция LLM и всё, что ломается в два часа ночи после деплоя.</p>
+        <p class="stack"><b>ии</b> azure openai · claude (tool calling, structured output) · azure speech · mcp-серверы · маскирование персональных данных<br><b>фронтенд</b> react 19 · typescript · vite · tailwind css · astro<br><b>бэкенд</b> python · fastapi · pydantic · node.js · azure functions · hono · postgresql<br><b>инфраструктура</b> azure · aws (lambda, cognito) · terraform · ansible · docker · gitlab ci с oidc · key vault + sops · nginx<br><b>качество</b> playwright · jest · vitest · pytest · grafana · prometheus · loki</p>
       </div>
     </div>
 
@@ -365,6 +368,7 @@
       <div class="chapter-body">
         <h2>Парсер перестрахования переписан; модели риска на трёх рынках</h2>
         <p>Переписал монолитный LLM-парсер договоров перестрахования в модульный DSPy-пайплайн — оптимизация промптов по метрикам, а не по настроению, с трекингом экспериментов. Построил и мониторил модели кредитного риска и фрода в Мексике, Чехии и Испании: признаки IV/WoE, дрейф PSI, винтажный анализ. Процессы n8n + MongoDB, сводящие ответы нескольких LLM в проверенные данные договора.</p>
+        <p class="stack"><b>стек</b> python · dspy · llm api · n8n · mongodb</p>
       </div>
     </div>
 
@@ -373,6 +377,7 @@
       <div class="chapter-body">
         <h2>Кредитный скоринг для мультирыночного кредитора</h2>
         <p>Моделирование кредитного риска и выявление мошенничества для кредитной платформы на нескольких рынках; разработка скоркарт с анализом IV/WoE, оптимизация ETL, качество данных.</p>
+        <p class="stack"><b>стек</b> python · pyspark · spark sql · sql · скоркарты iv/woe · мониторинг дрейфа psi</p>
       </div>
     </div>
 
@@ -381,6 +386,7 @@
       <div class="chapter-body">
         <h2>Ранее: облачные и дата-роли</h2>
         <p>Инфраструктура AWS в голландской страховой, качество данных для обучения навигационных моделей, валидация промышленных данных. Бакалавр Data Science, Технический университет Эйндховена.</p>
+        <p class="stack"><b>стек</b> aws (lambda, dynamodb, s3) · микросервисы · сквозные пайплайны данных</p>
       </div>
     </div>
 
