@@ -24,6 +24,8 @@
   body { margin:0; background:#521315; font-family:'PT Sans',sans-serif; }
   a { color:#8C2F22; }
   a:hover { color:#B8892C; }
+  a:focus-visible, video:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
+  html, body { overflow-x:clip; }
   ::selection { background:#E0B44A; color:#3A1210; }
   @keyframes shimmer { 0%,100%{box-shadow:0 0 26px rgba(224,180,74,.28)} 50%{box-shadow:0 0 46px rgba(224,180,74,.55)} }
 
@@ -202,6 +204,7 @@
   .marquee span { display:inline-block; white-space:nowrap; padding-left:100%;
     font-size:12px; letter-spacing:.1em; color:#7A1F22; animation:crawl 30s linear infinite; }
   @keyframes crawl { to { transform:translateX(-100%) } }
+  .marquee:hover span, .marquee:focus-within span { animation-play-state:paused; }
 
   .counter { display:inline-flex; align-items:center; gap:9px; margin-bottom:16px;
     font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:#8A6B44; }
@@ -293,6 +296,7 @@
   @media (prefers-reduced-motion: reduce) {
     .page::before, .hero::before, .carpet::before, .contact::before { animation:none; }
     .flycarpet, .caravan { display:none; }
+    .marquee span { animation:none; padding-left:0; white-space:normal; }
   }
 </style>
 </head>
@@ -359,7 +363,7 @@
       <div class="chapter-body">
         <h2>Forward deployed инженер, <a href="https://nuoxera.com">Nuoxera</a> — первый</h2>
         <p>Работаю внутри клиентских команд: выясняю задачу бизнеса и довожу до продакшена системы на ИИ — API, конвейеры данных, интерфейсы. На мне архитектура, интеграция LLM и всё, что ломается в два часа ночи после деплоя.</p>
-        <p class="stack"><b>ии</b> azure openai · claude (tool calling, structured output) · azure speech · mcp-серверы · маскирование персональных данных<br><b>фронтенд</b> react 19 · typescript · vite · tailwind css · astro<br><b>бэкенд</b> python · fastapi · pydantic · node.js · azure functions · hono · postgresql<br><b>инфраструктура</b> azure · aws (lambda, cognito) · terraform · ansible · docker · gitlab ci с oidc · key vault + sops · nginx<br><b>качество</b> playwright · jest · vitest · pytest · grafana · prometheus · loki</p>
+        <p class="stack"><b>ии</b> azure openai, claude (tool calling, structured output), azure speech, mcp-серверы, маскирование персональных данных<br><b>фронтенд</b> react 19, typescript, vite, tailwind css, astro<br><b>бэкенд</b> python, fastapi, pydantic, node.js, azure functions, hono, postgresql<br><b>инфраструктура</b> azure, aws (lambda, cognito), terraform, ansible, docker, gitlab ci с oidc, key vault + sops, nginx<br><b>качество</b> playwright, jest, vitest, pytest, grafana, prometheus, loki</p>
       </div>
     </div>
 
@@ -368,7 +372,7 @@
       <div class="chapter-body">
         <h2>Парсер перестрахования переписан; модели риска на трёх рынках</h2>
         <p>Переписал монолитный LLM-парсер договоров перестрахования в модульный DSPy-пайплайн — оптимизация промптов по метрикам, а не по настроению, с трекингом экспериментов. Построил и мониторил модели кредитного риска и фрода в Мексике, Чехии и Испании: признаки IV/WoE, дрейф PSI, винтажный анализ. Процессы n8n + MongoDB, сводящие ответы нескольких LLM в проверенные данные договора.</p>
-        <p class="stack"><b>стек</b> python · dspy · llm api · n8n · mongodb</p>
+        <p class="stack"><b>стек</b> python, dspy, llm api, n8n, mongodb</p>
       </div>
     </div>
 
@@ -377,7 +381,7 @@
       <div class="chapter-body">
         <h2>Кредитный скоринг для мультирыночного кредитора</h2>
         <p>Моделирование кредитного риска и выявление мошенничества для кредитной платформы на нескольких рынках; разработка скоркарт с анализом IV/WoE, оптимизация ETL, качество данных.</p>
-        <p class="stack"><b>стек</b> python · pyspark · spark sql · sql · скоркарты iv/woe · мониторинг дрейфа psi</p>
+        <p class="stack"><b>стек</b> python, pyspark, spark sql, sql, скоркарты iv/woe, мониторинг дрейфа psi</p>
       </div>
     </div>
 
@@ -386,7 +390,7 @@
       <div class="chapter-body">
         <h2>Ранее: облачные и дата-роли</h2>
         <p>Инфраструктура AWS в голландской страховой, качество данных для обучения навигационных моделей, валидация промышленных данных. Бакалавр Data Science, Технический университет Эйндховена.</p>
-        <p class="stack"><b>стек</b> aws (lambda, dynamodb, s3) · микросервисы · сквозные пайплайны данных</p>
+        <p class="stack"><b>стек</b> aws (lambda, dynamodb, s3), микросервисы, сквозные пайплайны данных</p>
       </div>
     </div>
 
