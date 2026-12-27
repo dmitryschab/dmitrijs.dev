@@ -18,7 +18,7 @@ jobs:
       - name: Stage site
         run: |
           mkdir -p dist
-          cp index.html ru.html 404.html dist/
+          cp index.html ru.html 404.html robots.txt sitemap.xml dist/
           cp -R assets dist/
           cp -R functions dist/   # Pages Functions: /api/hits, the visitor counter
 

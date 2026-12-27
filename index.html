@@ -4,6 +4,34 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dmitrijs Šabelniks — forward deployed AI engineer</title>
+<link rel="canonical" href="https://dmitrijs.dev/">
+<link rel="alternate" hreflang="en" href="https://dmitrijs.dev/">
+<link rel="alternate" hreflang="ru" href="https://dmitrijs.dev/ru">
+<link rel="alternate" hreflang="x-default" href="https://dmitrijs.dev/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": "https://dmitrijs.dev/#profile",
+  "url": "https://dmitrijs.dev/",
+  "inLanguage": "en",
+  "name": "Dmitrijs Šabelniks — forward deployed AI engineer",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://dmitrijs.dev/#person",
+    "name": "Dmitrijs Šabelniks",
+    "alternateName": [
+      "Дмитрий Шабельник",
+      "Dmitrijs Sabelniks"
+    ],
+    "jobTitle": "Forward Deployed AI Engineer",
+    "url": "https://dmitrijs.dev/",
+    "sameAs": [
+      "https://linkedin.com/in/dmitrijs-sabelniks"
+    ]
+  }
+}
+</script>
   <meta name="description" content="Dmitrijs Šabelniks, forward deployed AI engineer. I ship the systems businesses actually run on, plus AI. RAG, agentic workflows, LLM pipelines, credit risk. Riga.">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Dmitrijs Šabelniks — forward deployed AI engineer">
@@ -18,14 +46,22 @@
     #__bundler_thumbnail svg { width: 100%; height: 100%; object-fit: contain; }
     #__bundler_placeholder { color: #999; font-size: 14px; }
   </style>
-  <noscript>
-    <style>#__bundler_loading { display: none; }</style>
-    <div style="position:fixed;bottom:12px;left:12px;font:13px/1.4 -apple-system,BlinkMacSystemFont,sans-serif;color:#999;background:rgba(255,255,255,0.9);padding:6px 12px;border-radius:6px;box-shadow:0 1px 4px rgba(0,0,0,0.08);z-index:10000;">
-      This page requires JavaScript to display.
-    </div>
-  </noscript>
 </head>
 <body>
+  <noscript>
+    <style>
+      #__bundler_thumbnail, #__bundler_loading { display: none; }
+      body { background: #101010; color: white; }
+      main { max-width: 42rem; padding: 2rem; line-height: 1.6; }
+      main a { color: inherit; }
+    </style>
+    <main>
+      <h1>Dmitrijs Šabelniks</h1>
+      <p>Forward deployed AI engineer in Riga. I ship AI into real client environments and stay for the consequences. RAG, agentic workflows, LLM pipelines, credit risk.</p>
+      <p>Enable JavaScript for the interactive portfolio.</p>
+      <p><a href="/ru" lang="ru" hreflang="ru">По-русски</a> · <a href="https://linkedin.com/in/dmitrijs-sabelniks">LinkedIn</a></p>
+    </main>
+  </noscript>
   <div id="__bundler_thumbnail">
   <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
     <rect width="1200" height="800" fill="#000000"></rect>
@@ -164,6 +200,12 @@ document.addEventListener('DOMContentLoaded', async function() {
     // createElement so they execute, awaiting onload for src scripts to
     // preserve ordering (React before ReactDOM before Babel before text/babel).
     const doc = new DOMParser().parseFromString(template, 'text/html');
+    // Retain the original metadata when the design bundle replaces the document.
+    for (const tag of document.head.querySelectorAll(
+      'meta[name="description"], meta[property^="og:"], link[rel="canonical"], link[hreflang], script[type="application/ld+json"]'
+    )) {
+      doc.head.appendChild(doc.importNode(tag, true));
+    }
     document.documentElement.replaceWith(doc.documentElement);
     const dead = Array.from(document.scripts);
     for (const old of dead) {
